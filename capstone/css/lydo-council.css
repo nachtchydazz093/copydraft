@@ -1,0 +1,174 @@
+:root {
+  --primary: #2e3192; /* blue */
+  --secondary: #ffc107; /* yellow */
+  --light-bg: #f8f9fa;
+}
+
+
+/* Hero */
+.council-hero {
+  background: linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url('../img/lydo.png');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+  position: relative;
+}
+
+/* Fade-in animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.council-hero h1,
+.council-hero p,
+.council-hero .btn {
+  animation: fadeInUp 1s ease forwards;
+}
+
+.council-hero .btn {
+  animation-delay: 0.3s;
+}
+
+/* Hero button - yellow with subtle shadow */
+.council-hero .btn-light {
+  background-color: var(--secondary);
+  color: #212529;
+  font-weight: 700;
+  padding: 12px 30px;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(255, 193, 7, 0.3);
+  border: none;
+  transition: all 0.3s ease;
+}
+.council-hero .btn-light:hover {
+  background-color: #e6b800;
+  box-shadow: 0 6px 25px rgba(255, 193, 7, 0.6);
+  color: #212529;
+}
+
+@keyframes bounce {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(10px);
+  }
+}
+
+/* Section Divider */
+.section-divider {
+  height: 4px;
+  width: 60px;
+  background: linear-gradient(90deg, var(--secondary), #e6b800);
+  margin-bottom: 30px;
+}
+
+/* Council Section padding fix */
+.council-section {
+  padding-top: 60px; /* space above to prevent overlap */
+  padding-bottom: 80px;
+  background-color: var(--light-bg);
+}
+
+/* Member cards */
+.member-card {
+  border-radius: 12px;
+  background-color: white;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: default;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.07);
+}
+
+.member-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(46, 49, 146, 0.15);
+}
+
+/* Member photo container */
+.member-photo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+/* Icon colors */
+.member-photo i {
+  transition: color 0.3s ease;
+}
+
+.member-card:hover .member-photo i {
+  color: var(--primary);
+}
+
+/* Member text */
+.member-card h4,
+.member-card h5 {
+  color: var(--primary);
+  margin-bottom: 0.3rem;
+}
+
+.member-card p {
+  color: #666;
+  font-style: italic;
+  margin-bottom: 0;
+}
+
+/* Council achievements icons */
+.achievement-icon {
+  color: var(--secondary);
+  margin-right: 10px;
+}
+
+/* Cards inside organizational structure */
+.card {
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+  transition: box-shadow 0.3s ease;
+}
+
+.card:hover {
+  box-shadow: 0 16px 40px rgba(46, 49, 146, 0.15);
+}
+
+/* Organizational chart */
+.org-chart {
+  max-width: 100%;
+  margin: 0 auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .member-card {
+    margin-bottom: 30px;
+  }
+}
+
+/* Footer */
+footer {
+  background-color: #212529;
+  color: white;
+}
+
+.social-icons a {
+  color: white;
+  margin-right: 10px;
+  font-size: 1.2rem;
+  transition: color 0.3s;
+}

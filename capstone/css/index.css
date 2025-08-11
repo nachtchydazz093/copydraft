@@ -1,0 +1,280 @@
+/* =========================
+  1. ROOT VARIABLES
+  ========================= */
+:root {
+  --primary: #2563EB;
+  --primary-dark: #1E40AF;
+  --primary-light: #EFF6FF;
+  --success: #10B981;
+  --success-dark: #047857;
+  --warning: #F59E0B;
+  --warning-dark: #D97706;
+  --purple: #8B5CF6;
+  --purple-dark: #6D28D9;
+  --gray-bg: #F4F6FB;
+  --card-bg: #fff;
+  --card-radius: 18px;
+  --shadow: 0 2px 16px rgba(52,58,64,0.09);
+}
+
+/* =========================
+  2. BASE STYLES
+  ========================= */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(120deg, #F0F4FF 0%, #F9FAFB 100%);
+  color: #1E293B;
+  scroll-behavior: smooth;
+}
+
+/* =========================
+  9. HERO SECTION
+  ========================= */
+.council-hero {
+  background: linear-gradient(
+    rgba(37, 99, 235, 0.7),
+    rgba(30, 64, 175, 0.7)
+   ),
+   url('../img/lydo.png');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 0 60px 0;
+  text-align: center;
+  position: relative;
+  border-radius: 0 0 32px 32px;
+  box-shadow: 0 8px 32px rgba(52,58,64,0.10);
+}
+.council-hero h1,
+.council-hero p,
+.council-hero .btn {
+  animation: fadeInUp 1s ease forwards;
+}
+.council-hero .btn {
+  animation-delay: 0.3s;
+  background-color: var(--warning);
+  color: #212529;
+  font-weight: 700;
+  padding: 14px 36px;
+  border-radius: 50px;
+  box-shadow: 0 4px 15px rgba(255, 193, 7, 0.3);
+  border: none;
+  transition: all 0.3s ease;
+  font-size: 1.15rem;
+}
+.council-hero .btn:hover {
+  background-color: #e6b800;
+  box-shadow: 0 6px 25px rgba(255, 193, 7, 0.6);
+  color: #212529;
+}
+
+/* =========================
+  4. HERO STATS
+  ========================= */
+.hero-stats-row {
+  display: flex;
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.hero-stat-card {
+  flex: 1 1 180px;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  padding: 1.5rem 1.2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 180px;
+  margin-bottom: 1rem;
+}
+.hero-stat-icon {
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 10px;
+  font-size: 1.7rem;
+  background: var(--primary-light);
+}
+.hero-stat-title {
+  font-size: 1.1rem;
+  color: #64748B;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+.hero-stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+}
+
+/* =========================
+  5. QUICK ACTIONS
+  ========================= */
+.quick-actions-row {
+  display: flex;
+  gap: 1.2rem;
+  margin-bottom: 2.5rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+.quick-action-card {
+  flex: 1 1 160px;
+  background: #EFF6FF;
+  border-radius: 16px;
+  box-shadow: 0 2px 8px rgba(52,58,64,0.07);
+  padding: 1.1rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 140px;
+  cursor: pointer;
+  border: none;
+  transition: box-shadow 0.18s, transform 0.18s, background 0.18s;
+}
+.quick-action-card:hover {
+  background: #DBEAFE;
+  box-shadow: 0 8px 32px rgba(52,58,64,0.13);
+  transform: translateY(-4px) scale(1.025);
+}
+.quick-action-icon {
+  font-size: 1.5rem;
+  margin-bottom: 8px;
+  color: var(--primary-dark);
+}
+.quick-action-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1E293B;
+  text-align: center;
+}
+
+/* =========================
+  6. FEATURE CARDS
+  ========================= */
+.features-section {
+  padding: 80px 0;
+  background-color: transparent;
+}
+.feature-card {
+  padding: 30px;
+  text-align: center;
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: var(--shadow);
+  transition: all 0.3s ease;
+  height: 100%;
+  border-bottom: 3px solid transparent;
+}
+.feature-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+  border-bottom: 3px solid var(--primary);
+}
+.feature-card:hover .feature-icon {
+  background-color: var(--primary);
+  color: #fff;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.feature-icon {
+  font-size: 2.5rem;
+  color: var(--primary);
+  margin-bottom: 20px;
+  background-color: var(--primary-light);
+  width: 80px;
+  height: 80px;
+  line-height: 80px;
+  border-radius: 50%;
+  display: inline-block;
+}
+
+/* =========================
+  7. SECTION DIVIDER
+  ========================= */
+.section-divider {
+  width: 80px;
+  height: 4px;
+  background-color: var(--primary);
+  margin: 30px auto;
+  border-radius: 2px;
+}
+
+/* =========================
+  8. CTA SECTION
+  ========================= */
+.text-center.bg-primary {
+  background: linear-gradient(90deg, var(--primary) 60%, var(--primary-dark) 100%) !important;
+  color: white !important;
+  padding: 4rem 0;
+  border-radius: 24px 24px 0 0;
+  box-shadow: 0 -4px 32px rgba(37,99,235,0.08);
+}
+.text-center.bg-primary h2 {
+  font-weight: 700;
+}
+.text-center.bg-primary .btn-light {
+  border-radius: 50px;
+  padding: 12px 40px;
+  font-weight: 700;
+  font-size: 1.25rem;
+  transition: background-color 0.3s ease, color 0.3s ease;
+  background: #fff;
+  color: var(--primary-dark);
+  box-shadow: 0 4px 15px rgba(255, 193, 7, 0.15);
+}
+.text-center.bg-primary .btn-light:hover {
+  background-color: var(--warning);
+  color: var(--dark);
+}
+
+/* =========================
+  9. BUTTONS (GENERAL)
+  ========================= */
+.btn-outline-light {
+  border-width: 2px;
+}
+.btn.rounded-pill {
+  background-color: #fff;
+  color: var(--primary-dark);
+  border: 2px solid #fff;
+}
+
+/* =========================
+  10. ANIMATIONS
+  ========================= */
+@keyframes fadeInUp {
+  from {
+   opacity: 0;
+   transform: translateY(20px);
+  }
+  to {
+   opacity: 1;
+   transform: translateY(0);
+  }
+}
+@keyframes bounce {
+  0%, 100% {
+   transform: translateY(0);
+  }
+  50% {
+   transform: translateY(10px);
+  }
+}
+
+/* =========================
+  11. RESPONSIVE
+  ========================= */
+@media (max-width: 991.98px) {
+  .hero-stats-row, .quick-actions-row {
+    flex-direction: column;
+    gap: 1rem;
+  }
+  .features-section {
+    padding: 40px 0;
+  }
+}
